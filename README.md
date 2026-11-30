@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/14ddddae-c08d-4c4b-b015-6df428a907f6
 
 <img width="1449" height="987" alt="Doofus WideScreen" src="https://github.com/user-attachments/assets/afbd2b7b-d3e1-4d58-b051-445b9cc5f6ed" />
 
-# ***█ Latest Doofus UPDATE: --- WIDESCREEN --- Efforts to "perfect" the old Doofus MS-DOS game code are ongoing.. Code development and bugfixes continue.. a lot of updates & a lot of bugfixes need to be done, there is a lot of work.. 3d-GFX-Image-Art by: 2FUN / ISTANBUL***
+# ***█ Latest Doofus UPDATE: --- WIDESCREEN --- Efforts to "perfect" the old Doofus MS-DOS game code are ongoing.. Code development and bugfixes continue.. a lot of updates & a lot of bugfixes need to be done, there is a lot of work.. 3D-GFX-Image-Art by: 2FUN / ISTANBUL***
 # ***■ https://doofusforwindows.itch.io/doofus***
 # ***■ Doofus for WINDOWS 1-level DEMO (Alpha-Test version) is now ready for download: Doofus_DEMO.7z***
 # **■ DOWNLOAD-LINKS: https://www.mirrored.to/files/827A4A2C/Doofus_for_Windows.rar_links**
