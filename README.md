@@ -2,7 +2,8 @@
 # Beta testing for the full version on Windows is ongoing, and beta testing for the full version on Android has begun.
 
 <img width="1268" height="699" alt="Doofus_Android1" src="https://github.com/user-attachments/assets/19400105-ecc5-4bfc-8634-01b994717324" />
-
+<br>
+<br>
 https://github.com/user-attachments/assets/14ddddae-c08d-4c4b-b015-6df428a907f6
 
 # https://www.youtube.com/watch?v=PmBzKkQSlYE
